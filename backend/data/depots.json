@@ -1,0 +1,138 @@
+[
+  {
+    "_id": "23cp34rig7tfkikpp76lpu",
+    "code": "DEP-NOI37",
+    "name": "Noida Sector-37 Depot",
+    "location_lat": 28.5684,
+    "location_lng": 77.3488,
+    "polygon_geojson": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          28.572,
+          77.345
+        ],
+        [
+          28.572,
+          77.352
+        ],
+        [
+          28.565,
+          77.352
+        ],
+        [
+          28.565,
+          77.345
+        ],
+        [
+          28.572,
+          77.345
+        ]
+      ]
+    },
+    "createdAt": "2026-05-30T07:08:43.595Z",
+    "updatedAt": "2026-05-30T07:08:43.595Z"
+  },
+  {
+    "_id": "cqj8p5nq1oiluva4ir29wl",
+    "code": "DEP-ANV01",
+    "name": "Anand Vihar ISBT Depot",
+    "location_lat": 28.6475,
+    "location_lng": 77.3158,
+    "polygon_geojson": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          28.651,
+          77.311
+        ],
+        [
+          28.651,
+          77.32
+        ],
+        [
+          28.643,
+          77.32
+        ],
+        [
+          28.643,
+          77.311
+        ],
+        [
+          28.651,
+          77.311
+        ]
+      ]
+    },
+    "createdAt": "2026-05-30T07:08:43.596Z",
+    "updatedAt": "2026-05-30T07:08:43.596Z"
+  },
+  {
+    "_id": "n89dv4r1bggr3jtnjeeu",
+    "code": "DEP-GZB02",
+    "name": "Ghaziabad Main Depot",
+    "location_lat": 28.669,
+    "location_lng": 77.4377,
+    "polygon_geojson": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          28.673,
+          77.432
+        ],
+        [
+          28.673,
+          77.442
+        ],
+        [
+          28.664,
+          77.442
+        ],
+        [
+          28.664,
+          77.432
+        ],
+        [
+          28.673,
+          77.432
+        ]
+      ]
+    },
+    "createdAt": "2026-05-30T07:08:43.596Z",
+    "updatedAt": "2026-05-30T07:08:43.596Z"
+  },
+  {
+    "_id": "877sia3lsutx0g9iw2bl3",
+    "code": "DEP-MRT03",
+    "name": "Meerut Central Depot",
+    "location_lat": 28.9845,
+    "location_lng": 77.7064,
+    "polygon_geojson": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          28.989,
+          77.701
+        ],
+        [
+          28.989,
+          77.712
+        ],
+        [
+          28.98,
+          77.712
+        ],
+        [
+          28.98,
+          77.701
+        ],
+        [
+          28.989,
+          77.701
+        ]
+      ]
+    },
+    "createdAt": "2026-05-30T07:08:43.597Z",
+    "updatedAt": "2026-05-30T07:08:43.597Z"
+  }
+]

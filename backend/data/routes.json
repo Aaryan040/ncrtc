@@ -1,0 +1,158 @@
+[
+  {
+    "_id": "vsezl712y57sswdb3kw30a",
+    "code": "R-NOI-37",
+    "name": "Noida Sec-37 Feeder Loop",
+    "depotId": "23cp34rig7tfkikpp76lpu",
+    "stops": [
+      {
+        "name": "Noida Sector 37 Depot",
+        "lat": 28.5684,
+        "lng": 77.3488,
+        "sequence": 1,
+        "plannedOffsetMin": 0
+      },
+      {
+        "name": "Botanical Garden Metro",
+        "lat": 28.5641,
+        "lng": 77.3442,
+        "sequence": 2,
+        "plannedOffsetMin": 8
+      },
+      {
+        "name": "Noida Golf Course Metro",
+        "lat": 28.5672,
+        "lng": 77.3411,
+        "sequence": 3,
+        "plannedOffsetMin": 15
+      },
+      {
+        "name": "Noida City Center Metro",
+        "lat": 28.5747,
+        "lng": 77.356,
+        "sequence": 4,
+        "plannedOffsetMin": 22
+      },
+      {
+        "name": "Noida Sector 62 Metro",
+        "lat": 28.6219,
+        "lng": 77.3639,
+        "sequence": 5,
+        "plannedOffsetMin": 35
+      },
+      {
+        "name": "Khoda Colony Crossing",
+        "lat": 28.611,
+        "lng": 77.3512,
+        "sequence": 6,
+        "plannedOffsetMin": 45
+      },
+      {
+        "name": "Noida Sector 37 Depot Terminal",
+        "lat": 28.5684,
+        "lng": 77.3488,
+        "sequence": 7,
+        "plannedOffsetMin": 60
+      }
+    ],
+    "createdAt": "2026-05-30T07:08:43.686Z",
+    "updatedAt": "2026-05-30T07:08:43.686Z"
+  },
+  {
+    "_id": "nf1gtvlryztukige9o3c",
+    "code": "R-DL-ANV",
+    "name": "Anand Vihar to Vaishali Route",
+    "depotId": "cqj8p5nq1oiluva4ir29wl",
+    "stops": [
+      {
+        "name": "Anand Vihar ISBT Depot",
+        "lat": 28.6475,
+        "lng": 77.3158,
+        "sequence": 1,
+        "plannedOffsetMin": 0
+      },
+      {
+        "name": "Gazipur Crossing",
+        "lat": 28.6295,
+        "lng": 77.313,
+        "sequence": 2,
+        "plannedOffsetMin": 10
+      },
+      {
+        "name": "Kaushambi Metro Station",
+        "lat": 28.6451,
+        "lng": 77.3243,
+        "sequence": 3,
+        "plannedOffsetMin": 18
+      },
+      {
+        "name": "Vaishali Metro Station",
+        "lat": 28.6436,
+        "lng": 77.3384,
+        "sequence": 4,
+        "plannedOffsetMin": 25
+      },
+      {
+        "name": "Vasundhara Sector-10",
+        "lat": 28.6602,
+        "lng": 77.3475,
+        "sequence": 5,
+        "plannedOffsetMin": 35
+      },
+      {
+        "name": "Anand Vihar Depot Terminal",
+        "lat": 28.6475,
+        "lng": 77.3158,
+        "sequence": 6,
+        "plannedOffsetMin": 50
+      }
+    ],
+    "createdAt": "2026-05-30T07:08:43.686Z",
+    "updatedAt": "2026-05-30T07:08:43.686Z"
+  },
+  {
+    "_id": "sey6f2h657c38o4chyakg",
+    "code": "R-GZB-FE",
+    "name": "Ghaziabad Station Loop",
+    "depotId": "n89dv4r1bggr3jtnjeeu",
+    "stops": [
+      {
+        "name": "Ghaziabad Main Depot",
+        "lat": 28.669,
+        "lng": 77.4377,
+        "sequence": 1,
+        "plannedOffsetMin": 0
+      },
+      {
+        "name": "Ghaziabad Railway Station",
+        "lat": 28.6611,
+        "lng": 77.4312,
+        "sequence": 2,
+        "plannedOffsetMin": 10
+      },
+      {
+        "name": "Kavi Nagar Market",
+        "lat": 28.6685,
+        "lng": 77.452,
+        "sequence": 3,
+        "plannedOffsetMin": 20
+      },
+      {
+        "name": "Raj Nagar Extension",
+        "lat": 28.6948,
+        "lng": 77.4411,
+        "sequence": 4,
+        "plannedOffsetMin": 32
+      },
+      {
+        "name": "Ghaziabad Main Depot Terminal",
+        "lat": 28.669,
+        "lng": 77.4377,
+        "sequence": 5,
+        "plannedOffsetMin": 45
+      }
+    ],
+    "createdAt": "2026-05-30T07:08:43.687Z",
+    "updatedAt": "2026-05-30T07:08:43.687Z"
+  }
+]

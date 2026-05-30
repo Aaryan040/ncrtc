@@ -1,0 +1,117 @@
+[
+  {
+    "_id": "76x792hhp96icp0ttay1f",
+    "regNo": "UP 16AT 2021",
+    "depotId": "23cp34rig7tfkikpp76lpu",
+    "status": "active",
+    "createdAt": "2026-05-30T07:08:43.598Z",
+    "updatedAt": "2026-05-30T07:08:43.598Z"
+  },
+  {
+    "_id": "iygy130eomhvk6ws5tv8bj",
+    "regNo": "UP 16AT 2022",
+    "depotId": "23cp34rig7tfkikpp76lpu",
+    "status": "active",
+    "createdAt": "2026-05-30T07:08:43.598Z",
+    "updatedAt": "2026-05-30T08:30:56.583Z",
+    "geofenceBreach": false
+  },
+  {
+    "_id": "t1knvk0cj2a6imbjuizf8i",
+    "regNo": "UP 16AT 2023",
+    "depotId": "23cp34rig7tfkikpp76lpu",
+    "status": "active",
+    "createdAt": "2026-05-30T07:08:43.598Z",
+    "updatedAt": "2026-05-30T08:30:56.641Z",
+    "geofenceBreach": false
+  },
+  {
+    "_id": "xhg4g5udgqfm99435ydcnq",
+    "regNo": "UP 16AT 2024",
+    "depotId": "23cp34rig7tfkikpp76lpu",
+    "status": "maintenance",
+    "createdAt": "2026-05-30T07:08:43.599Z",
+    "updatedAt": "2026-05-30T08:30:56.722Z",
+    "geofenceBreach": false
+  },
+  {
+    "_id": "p94z9l30wiiiyqq48c9g0b",
+    "regNo": "DL 1PD 1001",
+    "depotId": "cqj8p5nq1oiluva4ir29wl",
+    "status": "active",
+    "createdAt": "2026-05-30T07:08:43.599Z",
+    "updatedAt": "2026-05-30T07:08:43.599Z"
+  },
+  {
+    "_id": "tiql7p3a6ide83ekyp4vsq",
+    "regNo": "DL 1PD 1002",
+    "depotId": "cqj8p5nq1oiluva4ir29wl",
+    "status": "active",
+    "createdAt": "2026-05-30T07:08:43.600Z",
+    "updatedAt": "2026-05-30T08:30:56.894Z",
+    "geofenceBreach": false
+  },
+  {
+    "_id": "r3lc54rimmmv8cbdnkf7a",
+    "regNo": "DL 1PD 1003",
+    "depotId": "cqj8p5nq1oiluva4ir29wl",
+    "status": "active",
+    "createdAt": "2026-05-30T07:08:43.600Z",
+    "updatedAt": "2026-05-30T08:30:56.954Z",
+    "geofenceBreach": false
+  },
+  {
+    "_id": "ql5htpb8n6jnt3el663f7",
+    "regNo": "DL 1PD 1004",
+    "depotId": "cqj8p5nq1oiluva4ir29wl",
+    "status": "active",
+    "createdAt": "2026-05-30T07:08:43.600Z",
+    "updatedAt": "2026-05-30T08:30:52.017Z",
+    "geofenceBreach": false
+  },
+  {
+    "_id": "a9cfkx8320n0me8w4adiafq",
+    "regNo": "UP 14CT 5001",
+    "depotId": "n89dv4r1bggr3jtnjeeu",
+    "status": "active",
+    "createdAt": "2026-05-30T07:08:43.601Z",
+    "updatedAt": "2026-05-30T08:30:52.087Z",
+    "geofenceBreach": false
+  },
+  {
+    "_id": "5ns2ckkbwf4rhuq3123bxn",
+    "regNo": "UP 14CT 5002",
+    "depotId": "n89dv4r1bggr3jtnjeeu",
+    "status": "active",
+    "createdAt": "2026-05-30T07:08:43.601Z",
+    "updatedAt": "2026-05-30T08:30:52.140Z",
+    "geofenceBreach": false
+  },
+  {
+    "_id": "fghcbvn4divi8ab5e3rn9",
+    "regNo": "UP 14CT 5003",
+    "depotId": "n89dv4r1bggr3jtnjeeu",
+    "status": "maintenance",
+    "createdAt": "2026-05-30T07:08:43.602Z",
+    "updatedAt": "2026-05-30T08:30:52.198Z",
+    "geofenceBreach": false
+  },
+  {
+    "_id": "l0gimr1m7yr122a1x2p515a",
+    "regNo": "UP 15DT 9001",
+    "depotId": "877sia3lsutx0g9iw2bl3",
+    "status": "active",
+    "createdAt": "2026-05-30T07:08:43.602Z",
+    "updatedAt": "2026-05-30T08:30:52.254Z",
+    "geofenceBreach": false
+  },
+  {
+    "_id": "bfn2nri11jbboilvwblzcw",
+    "regNo": "UP 15DT 9002",
+    "depotId": "877sia3lsutx0g9iw2bl3",
+    "status": "active",
+    "createdAt": "2026-05-30T07:08:43.602Z",
+    "updatedAt": "2026-05-30T08:30:52.309Z",
+    "geofenceBreach": false
+  }
+]

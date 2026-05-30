@@ -1,0 +1,112 @@
+[
+  {
+    "_id": "tpe3w4koyyadmb13ok5ptk",
+    "type": "breakdown",
+    "severity": "P1",
+    "status": "Open",
+    "raisedBy": "4du6fixtoe1o7eok82oxp",
+    "assignedTo": null,
+    "vehicleId": "76x792hhp96icp0ttay1f",
+    "depotId": "23cp34rig7tfkikpp76lpu",
+    "description": "Engine heating up rapidly at Botanical Garden Metro stop. Smoke visible from bonnet. Passengers safely evacuated.",
+    "createdAt": "2026-05-30T07:08:43.700Z",
+    "events": [
+      {
+        "ts": "2026-05-30T06:53:43.700Z",
+        "actorId": "4du6fixtoe1o7eok82oxp",
+        "actorName": "Ramesh Yadav",
+        "fromStatus": "",
+        "toStatus": "Open",
+        "note": "Incident raised by Driver via mobile panic/alert panel."
+      }
+    ],
+    "updatedAt": "2026-05-30T07:08:43.700Z"
+  },
+  {
+    "_id": "vxz77uwcbqdueek6z7cowp",
+    "type": "complaint",
+    "severity": "P2",
+    "status": "In Progress",
+    "raisedBy": "tpbhj1vo07rlgqbl45oo",
+    "assignedTo": "aqcze38l51v6srgt28kk76",
+    "vehicleId": "iygy130eomhvk6ws5tv8bj",
+    "depotId": "23cp34rig7tfkikpp76lpu",
+    "description": "AC cooling malfunctioning in UP 16AT 2022. Commuters complaining about high humidity inside.",
+    "createdAt": "2026-05-30T07:08:43.701Z",
+    "events": [
+      {
+        "ts": "2026-05-30T04:08:43.701Z",
+        "actorId": "tpbhj1vo07rlgqbl45oo",
+        "actorName": "Suresh Kumar",
+        "fromStatus": "",
+        "toStatus": "Open",
+        "note": "Raised during morning shift inspection."
+      },
+      {
+        "ts": "2026-05-30T04:38:43.701Z",
+        "actorId": "aqcze38l51v6srgt28kk76",
+        "actorName": "Rajesh Sharma",
+        "fromStatus": "Open",
+        "toStatus": "Acknowledged",
+        "note": "Depot manager acknowledged the issue."
+      },
+      {
+        "ts": "2026-05-30T05:08:43.701Z",
+        "actorId": "aqcze38l51v6srgt28kk76",
+        "actorName": "Rajesh Sharma",
+        "fromStatus": "Acknowledged",
+        "toStatus": "In Progress",
+        "note": "Assigned electrical mechanic to inspect HVAC ducts at terminal stop."
+      }
+    ],
+    "updatedAt": "2026-05-30T07:08:43.701Z"
+  },
+  {
+    "_id": "ehj5t6bmzswld90jbcek",
+    "type": "accident",
+    "severity": "P1",
+    "status": "Resolved",
+    "raisedBy": "0uwygmvpvv22olf7gkk9nb",
+    "assignedTo": "851avspqlykcrg34m4cyfm",
+    "vehicleId": "p94z9l30wiiiyqq48c9g0b",
+    "depotId": "cqj8p5nq1oiluva4ir29wl",
+    "description": "Minor collision at Anand Vihar crossing. Auto-rickshaw scraped vehicle rear bumper. No injuries.",
+    "createdAt": "2026-05-30T07:08:43.701Z",
+    "resolvedAt": "2026-05-30T06:08:43.701Z",
+    "events": [
+      {
+        "ts": "2026-05-30T01:08:43.701Z",
+        "actorId": "0uwygmvpvv22olf7gkk9nb",
+        "actorName": "Dinesh Prasad",
+        "fromStatus": "",
+        "toStatus": "Open",
+        "note": "Incident reported."
+      },
+      {
+        "ts": "2026-05-30T01:38:43.701Z",
+        "actorId": "851avspqlykcrg34m4cyfm",
+        "actorName": "Vikram Singh",
+        "fromStatus": "Open",
+        "toStatus": "Acknowledged",
+        "note": "Assigned incident to Control Center."
+      },
+      {
+        "ts": "2026-05-30T04:08:43.701Z",
+        "actorId": "851avspqlykcrg34m4cyfm",
+        "actorName": "Vikram Singh",
+        "fromStatus": "Acknowledged",
+        "toStatus": "In Progress",
+        "note": "Traffic marshal dispatched to location. Inspected damages."
+      },
+      {
+        "ts": "2026-05-30T06:08:43.701Z",
+        "actorId": "851avspqlykcrg34m4cyfm",
+        "actorName": "Vikram Singh",
+        "fromStatus": "In Progress",
+        "toStatus": "Resolved",
+        "note": "Incident cleared. Compromise signed, no claims. Vehicle returned to route."
+      }
+    ],
+    "updatedAt": "2026-05-30T07:08:43.701Z"
+  }
+]

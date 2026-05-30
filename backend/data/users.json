@@ -1,0 +1,156 @@
+[
+  {
+    "_id": "ccne82ih1xsu5lo7x0en8q",
+    "username": "admin1",
+    "passwordHash": "$2a$10$hJqSsfRyUyMKOuSZV57RNOSPvudGX1.w16C9gRwrbslwqrnlsKDrK",
+    "fullName": "Aaryan (Admin)",
+    "role": "admin",
+    "depotId": null,
+    "phone": "+919999900001",
+    "createdAt": "2026-05-30T07:08:43.680Z",
+    "updatedAt": "2026-05-30T07:08:43.680Z"
+  },
+  {
+    "_id": "851avspqlykcrg34m4cyfm",
+    "username": "operator1",
+    "passwordHash": "$2a$10$hJqSsfRyUyMKOuSZV57RNOSPvudGX1.w16C9gRwrbslwqrnlsKDrK",
+    "fullName": "Vikram Singh",
+    "role": "control_operator",
+    "depotId": null,
+    "phone": "+919999900002",
+    "createdAt": "2026-05-30T07:08:43.681Z",
+    "updatedAt": "2026-05-30T07:08:43.681Z"
+  },
+  {
+    "_id": "aqcze38l51v6srgt28kk76",
+    "username": "manager1",
+    "passwordHash": "$2a$10$hJqSsfRyUyMKOuSZV57RNOSPvudGX1.w16C9gRwrbslwqrnlsKDrK",
+    "fullName": "Rajesh Sharma",
+    "role": "depot_manager",
+    "depotId": "23cp34rig7tfkikpp76lpu",
+    "phone": "+919999900011",
+    "createdAt": "2026-05-30T07:08:43.681Z",
+    "updatedAt": "2026-05-30T07:08:43.681Z"
+  },
+  {
+    "_id": "k5qb0emz45o287t0qgxz",
+    "username": "manager2",
+    "passwordHash": "$2a$10$hJqSsfRyUyMKOuSZV57RNOSPvudGX1.w16C9gRwrbslwqrnlsKDrK",
+    "fullName": "Sanjay Dutt",
+    "role": "depot_manager",
+    "depotId": "cqj8p5nq1oiluva4ir29wl",
+    "phone": "+919999900012",
+    "createdAt": "2026-05-30T07:08:43.682Z",
+    "updatedAt": "2026-05-30T07:08:43.682Z"
+  },
+  {
+    "_id": "8tqh2ad1qvlp7pu2ekj9c",
+    "username": "manager3",
+    "passwordHash": "$2a$10$hJqSsfRyUyMKOuSZV57RNOSPvudGX1.w16C9gRwrbslwqrnlsKDrK",
+    "fullName": "Amit Verma",
+    "role": "depot_manager",
+    "depotId": "n89dv4r1bggr3jtnjeeu",
+    "phone": "+919999900013",
+    "createdAt": "2026-05-30T07:08:43.682Z",
+    "updatedAt": "2026-05-30T07:08:43.682Z"
+  },
+  {
+    "_id": "4du6fixtoe1o7eok82oxp",
+    "username": "driver1",
+    "passwordHash": "$2a$10$hJqSsfRyUyMKOuSZV57RNOSPvudGX1.w16C9gRwrbslwqrnlsKDrK",
+    "fullName": "Ramesh Yadav",
+    "role": "driver",
+    "depotId": "23cp34rig7tfkikpp76lpu",
+    "phone": "+919876543210",
+    "createdAt": "2026-05-30T07:08:43.682Z",
+    "updatedAt": "2026-05-30T07:08:43.682Z"
+  },
+  {
+    "_id": "tpbhj1vo07rlgqbl45oo",
+    "username": "driver2",
+    "passwordHash": "$2a$10$hJqSsfRyUyMKOuSZV57RNOSPvudGX1.w16C9gRwrbslwqrnlsKDrK",
+    "fullName": "Suresh Kumar",
+    "role": "driver",
+    "depotId": "23cp34rig7tfkikpp76lpu",
+    "phone": "+919876543211",
+    "createdAt": "2026-05-30T07:08:43.683Z",
+    "updatedAt": "2026-05-30T07:08:43.683Z"
+  },
+  {
+    "_id": "9853kgu1y763wgofxr7mae",
+    "username": "driver3",
+    "passwordHash": "$2a$10$hJqSsfRyUyMKOuSZV57RNOSPvudGX1.w16C9gRwrbslwqrnlsKDrK",
+    "fullName": "Satish Pal",
+    "role": "driver",
+    "depotId": "23cp34rig7tfkikpp76lpu",
+    "phone": "+919876543212",
+    "createdAt": "2026-05-30T07:08:43.683Z",
+    "updatedAt": "2026-05-30T07:08:43.683Z"
+  },
+  {
+    "_id": "0uwygmvpvv22olf7gkk9nb",
+    "username": "driver4",
+    "passwordHash": "$2a$10$hJqSsfRyUyMKOuSZV57RNOSPvudGX1.w16C9gRwrbslwqrnlsKDrK",
+    "fullName": "Dinesh Prasad",
+    "role": "driver",
+    "depotId": "cqj8p5nq1oiluva4ir29wl",
+    "phone": "+919876543213",
+    "createdAt": "2026-05-30T07:08:43.684Z",
+    "updatedAt": "2026-05-30T07:08:43.684Z"
+  },
+  {
+    "_id": "qbipcokz8xh68r2mo99t2k",
+    "username": "driver5",
+    "passwordHash": "$2a$10$hJqSsfRyUyMKOuSZV57RNOSPvudGX1.w16C9gRwrbslwqrnlsKDrK",
+    "fullName": "Manoj Kumar",
+    "role": "driver",
+    "depotId": "cqj8p5nq1oiluva4ir29wl",
+    "phone": "+919876543214",
+    "createdAt": "2026-05-30T07:08:43.684Z",
+    "updatedAt": "2026-05-30T07:08:43.684Z"
+  },
+  {
+    "_id": "6ry7bi8vb0sw5xj6bt40a",
+    "username": "driver6",
+    "passwordHash": "$2a$10$hJqSsfRyUyMKOuSZV57RNOSPvudGX1.w16C9gRwrbslwqrnlsKDrK",
+    "fullName": "Hari Om",
+    "role": "driver",
+    "depotId": "n89dv4r1bggr3jtnjeeu",
+    "phone": "+919876543215",
+    "createdAt": "2026-05-30T07:08:43.684Z",
+    "updatedAt": "2026-05-30T07:08:43.684Z"
+  },
+  {
+    "_id": "v0qi665l9ybpziwwmwneu",
+    "username": "driver7",
+    "passwordHash": "$2a$10$hJqSsfRyUyMKOuSZV57RNOSPvudGX1.w16C9gRwrbslwqrnlsKDrK",
+    "fullName": "Ranveer Singh",
+    "role": "driver",
+    "depotId": "n89dv4r1bggr3jtnjeeu",
+    "phone": "+919876543216",
+    "createdAt": "2026-05-30T07:08:43.685Z",
+    "updatedAt": "2026-05-30T07:08:43.685Z"
+  },
+  {
+    "_id": "ms0vot44ogs4sdv8b5im8",
+    "username": "conductor1",
+    "passwordHash": "$2a$10$hJqSsfRyUyMKOuSZV57RNOSPvudGX1.w16C9gRwrbslwqrnlsKDrK",
+    "fullName": "Kapil Dev",
+    "role": "conductor",
+    "depotId": "23cp34rig7tfkikpp76lpu",
+    "phone": "+919911223344",
+    "createdAt": "2026-05-30T07:08:43.685Z",
+    "updatedAt": "2026-05-30T07:08:43.685Z"
+  },
+  {
+    "_id": "62ihuylvf6e3kcttfvgnz",
+    "username": "conductor2",
+    "passwordHash": "$2a$10$hJqSsfRyUyMKOuSZV57RNOSPvudGX1.w16C9gRwrbslwqrnlsKDrK",
+    "fullName": "Sunil Gavaskar",
+    "role": "conductor",
+    "depotId": "cqj8p5nq1oiluva4ir29wl",
+    "phone": "+919911223345",
+    "createdAt": "2026-05-30T07:08:43.685Z",
+    "updatedAt": "2026-05-30T07:08:43.685Z"
+  }
+]
